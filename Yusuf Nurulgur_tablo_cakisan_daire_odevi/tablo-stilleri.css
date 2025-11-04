@@ -1,0 +1,18 @@
+.external-tablo {
+    width: 50%;
+    border-collapse: collapse;
+    margin-bottom: 20px;
+}
+.external-tablo th, .external-tablo td {
+    border: 1px solid #228b22;
+    padding: 12px;
+    text-align: center;
+    font-family: Verdana, sans-serif;
+    font-size: 15px;
+    color: #228b22;
+    font-weight: 600; 
+    font-style: normal; 
+}
+.external-tablo th {
+    background-color: #f0fff0;
+}

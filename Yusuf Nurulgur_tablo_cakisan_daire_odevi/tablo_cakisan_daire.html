@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>5-6.hafta tablo ödevi</title>
+    
+    <link rel="stylesheet" href="tablo-stilleri.css"> 
+    
+    <style>
+        .internal-tablo {
+            width: 50%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+        .internal-tablo th, .internal-tablo td {
+            border: 2px solid #366c8d;
+            padding: 10px;
+            text-align: center;
+            font-family: Arial, sans-serif; 
+            font-size: 16px; 
+            color: #366c8d; 
+            font-weight: bold; 
+        }
+        .internal-tablo th {
+            background-color: #f0f8ff;
+        }
+        
+        .container {
+            position: relative; 
+            width: 400px;
+            height: 350px;
+            margin: 50px auto;
+        }
+        .circle {
+            position: absolute; 
+            width: 200px;
+            height: 200px;
+            border-radius: 50%; 
+        }
+        
+        .circle-1 {
+            background-color: rgba(255, 120, 0, 0.6); 
+            top: 0;
+            left: 0;
+        }
+        .circle-2 {
+            background-color: rgba(100, 0, 200, 0.6); 
+            top: 0;
+            left: 150px; 
+        }
+        .circle-3 {
+            background-color: rgba(255, 255, 0, 0.6); 
+            top: 150px; 
+            left: 75px; 
+        }
+    </style>
+</head>
+<body>
+
+    <h1>3 farklı program tablosu</h1>
+    
+    <h3>1. Kopya: Inline CSS</h3>
+    <table style="width: 50%; border-collapse: collapse; margin-bottom: 30px;">
+        <thead>
+            <tr style="background-color: #e2e2e2;">
+                <th style="border: 1px solid #000; padding: 10px; font-family: 'Times New Roman', serif; font-size: 18px; color: #000; font-style: italic;">Ders</th>
+                <th style="border: 1px solid #000; padding: 10px; font-family: 'Times New Roman', serif; font-size: 18px; color: #000; font-style: italic;">Pazartesi</th>
+                <th style="border: 1px solid #000; padding: 10px; font-family: 'Times New Roman', serif; font-size: 18px; color: #000; font-style: italic;">Salı</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td style="border: 1px solid #000; padding: 10px; text-align: center; font-family: 'Times New Roman', serif; font-size: 16px; color: #000; font-weight: normal;">1. Saat</td>
+                <td style="border: 1px solid #000; padding: 10px; text-align: center; font-family: 'Times New Roman', serif; font-size: 16px; color: #000; font-weight: normal;">Matematik</td>
+                <td style="border: 1px solid #000; padding: 10px; text-align: center; font-family: 'Times New Roman', serif; font-size: 16px; color: #000; font-weight: normal;">Biyoloji</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>2. Kopya: Internal CSS</h3>
+    <table class="internal-tablo">
+        <thead>
+            <tr>
+                <th>Ders</th>
+                <th>Pazartesi</th>
+                <th>Salı</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1. Saat</td>
+                <td>Matematik</td>
+                <td>Biyoloji</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h3>3. Kopya: External CSS</h3>
+    <table class="external-tablo">
+        <thead>
+            <tr>
+                <th>Ders</th>
+                <th>Pazartesi</th>
+                <th>Salı</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>1. Saat</td>
+                <td>Matematik</td>
+                <td>Biyoloji</td>
+            </tr>
+        </tbody>
+    </table>
+    
+    <hr>
+    
+    <h1>Çakışan Daireler</h1>
+    <div class="container">
+        <div class="circle circle-1"></div>
+        <div class="circle circle-2"></div>
+        <div class="circle circle-3"></div>
+    </div>
+
+</body>
+</html>
